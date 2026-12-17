@@ -1,1 +1,2 @@
-# Analisis-Sentimen-Aplikasi-GOJEK
+# Analisis Sentimen Aplikasi GOJEK
+Proyek analisis sentimen terhadap ulasan pengguna aplikasi Gojek menggunakan algoritma Random Forest sebagai bagian dari proyek sertifikasi BNSP Ilmuwan Data Muda. Menggunakan dataset dari Kaggle, proyek ini mencakup tahapan preprocessing teks, seperti case folding, normalisasi teks, tokenisasi, stopword removal, dan stemming, untuk mengklasifikasikan ulasan ke dalam kategori sentimen positif, netral, dan negatif. Model memperoleh akurasi sebesar 75% berdasarkan hasil evaluasi.
